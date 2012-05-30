@@ -6,7 +6,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ## Documentation
 
-* 0.7.0: [[JavaDoc | http://cowtowncoder.github.com/java-merge-sort/javadoc/0.7.0/]]
+* 0.7.x: [[JavaDoc | http://cowtowncoder.github.com/java-merge-sort/javadoc/0.7.1/]]
 
 ## Artifacts
 
@@ -18,4 +18,4 @@ Most commonly artifacts are accessed using Maven, via Maven 2 repositories:
 New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]],from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
 Here are quick links to the central Maven repository for manual downloading:
 
-* 0.7.0: [[jar | http://repo2.maven.org/maven2/com/fasterxml/util/java-merge-sort/0.7.0/java-merge-sort-0.7.0.jar]]
+* 0.7.1: [[jar | http://repo2.maven.org/maven2/com/fasterxml/util/java-merge-sort/0.7.1/java-merge-sort-0.7.1.jar]]
