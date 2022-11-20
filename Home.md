@@ -8,8 +8,13 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadoc
 
-* [1.1](https://cowtowncoder.github.io/java-merge-sort/javadoc/1.1/)
-* [1.0](https://cowtowncoder.github.io/java-merge-sort/javadoc/1.0/)
+* [1.1](https://cowtowncoder.github.io/java-merge-sort/javadoc/1.1/) (1.1.0 released 2022-11-19)
+* [1.0](https://cowtowncoder.github.io/java-merge-sort/javadoc/1.0/) (1.0.2 released 2019-09-18)
+
+### Minimum JDK Requirement
+
+* Version 1.0 requires Java 6
+* Version 1.1 and above requires Java 8
 
 ## Artifacts
 
