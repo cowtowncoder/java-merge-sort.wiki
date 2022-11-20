@@ -8,7 +8,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadoc
 
-* [1.1](https://cowtowncoder.github.io/java-merge-sort/docs/javadoc/1.1/)
+* [1.1](https://cowtowncoder.github.io/java-merge-sort/javadoc/1.1/)
 
 ## Artifacts
 
@@ -22,5 +22,5 @@ All jars also included OSGi metadata to make them valid OSGi bundles.
 
 Here are quick links to the central Maven repository for manual downloading:
 
-* [1.1.0 (jar)]http://repo2.maven.org/maven2/com/fasterxml/util/java-merge-sort/1.1.0/java-merge-sort-1.1.0.jar]]
-* [1.1.0 (jar)]http://repo2.maven.org/maven2/com/fasterxml/util/java-merge-sort/1.0.0/java-merge-sort-1.0.0.jar]]
+* [1.1.0 (jar)](http://repo2.maven.org/maven2/com/fasterxml/util/java-merge-sort/1.1.0/java-merge-sort-1.1.0.jar)
+* [1.1.0 (jar)](http://repo2.maven.org/maven2/com/fasterxml/util/java-merge-sort/1.0.0/java-merge-sort-1.0.0.jar)
